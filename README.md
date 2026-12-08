@@ -12,9 +12,11 @@ The repository contains **760 Lean files** with **290,629 source lines** (283,90
 
 ## Main results
 
-Write $F$ for the swap on two qutrits and set $t_*=(1+2^{-256})/3$. The normalized Werner state is
+Write $F$ for the swap on two qutrits and set $t_{\ast}=(1+2^{-256})/3$. The normalized Werner state is
 
-$$\rho_* = \frac{I-t_*F}{9-3t_*}.$$
+```math
+\rho_{\ast} = \frac{I-t_{\ast}F}{9-3t_{\ast}}.
+```
 
 The main Lean module contains two entry points. [Main theorem source](WernerNPT/TabiaPackedCertifiedFixedCandidate.lean)
 
@@ -25,7 +27,9 @@ The main Lean module contains two entry points. [Main theorem source](WernerNPT/
 
 In physical terms, for every finite $n$ and every vector $\psi$ of Schmidt rank at most two across $A^n:B^n$,
 
-$$\langle\psi\mid(\rho_*^{T_B})^{\otimes n}\mid\psi\rangle\ge 0.$$
+```math
+\langle\psi\mid(\rho_{\ast}^{T_B})^{\otimes n}\mid\psi\rangle\ge 0.
+```
 
 Together with strict NPT, the Schmidt-rank-two distillability criterion identifies this state as NPT bound entangled. The audit module also expresses the physical inequality directly using sums over the two registers and the entrywise tensor kernel. [Physical bridge](WernerNPT/PhysicalBridge.lean) · [Audit module](WernerNPT/AuditFixedWernerPhysical.lean) · [Partial-trace formulation](https://doi.org/10.1007/s11005-025-01935-y)
 
@@ -55,6 +59,6 @@ To check the integrity of the included Lean sources and build configuration, run
 
 1. **Encode the finite certificate.** The Lean source records 398 pairing diagrams, two arrays of integer numerators, and their common denominator. [Diagram data in Lean](WernerNPT/TabiaQutritDiagrams.lean)
 2. **Check the finite matrix conditions.** Lean relates the integer column checks to the physical matrices, bounds rounding error, and uses verified congruence margins to prove positive semidefiniteness. A separate exact calculation checks the kernel equation on the anchor columns. [Finite-certificate assembly](WernerNPT/TabiaFixedStateCertificate.lean) · [Integer congruence bounds](WernerNPT/TabiaMatchedDyadicCertificate.lean) · [Anchor verification](WernerNPT/TabiaVerifiedPhysicalAnchor.lean)
-3. **Lift to all copies and change parameters.** The tensor-power argument applies the verified Choi conditions to the seed at $62500/187499$. The parameter-transfer theorem carries its all-copy bound to $t_*$. [Choi certificate transfer](WernerNPT/FaisalTabiaCertificateTransfer.lean) · [Parameter transfer](WernerNPT/FaisalTabiaParameterTransfer.lean)
+3. **Lift to all copies and change parameters.** The tensor-power argument applies the verified Choi conditions to the seed at $62500/187499$. The parameter-transfer theorem carries its all-copy bound to $t_{\ast}$. [Choi certificate transfer](WernerNPT/FaisalTabiaCertificateTransfer.lean) · [Parameter transfer](WernerNPT/FaisalTabiaParameterTransfer.lean)
 
 The original attribution and license notice for `NPT/` are included with that source. [NPT license notice](NPT/LICENSE)
