@@ -1,0 +1,209 @@
+import WernerNPT.TabiaPackedPhysicalColumnCheck0
+import WernerNPT.TabiaPackedPhysicalColumnCheck1
+import WernerNPT.TabiaPackedPhysicalColumnCheck2
+import WernerNPT.TabiaPackedPhysicalColumnCheck3
+import WernerNPT.TabiaPackedPhysicalColumnCheck4
+import WernerNPT.TabiaPackedPhysicalColumnCheck5
+import WernerNPT.TabiaPackedPhysicalColumnCheck6
+import WernerNPT.TabiaPackedPhysicalColumnCheck7
+import WernerNPT.TabiaPackedPhysicalColumnCheck8
+import WernerNPT.TabiaPackedPhysicalColumnCheck9
+import WernerNPT.TabiaPackedPhysicalColumnCheck10
+import WernerNPT.TabiaPackedPhysicalColumnCheck11
+import WernerNPT.TabiaPackedPhysicalColumnCheck12
+import WernerNPT.TabiaPackedPhysicalColumnCheck13
+import WernerNPT.TabiaPackedPhysicalColumnCheck14
+import WernerNPT.TabiaPackedPhysicalColumnCheck15
+import WernerNPT.TabiaPackedPhysicalColumnCheck16
+import WernerNPT.TabiaPackedPhysicalColumnCheck17
+import WernerNPT.TabiaPackedPhysicalColumnCheck18
+import WernerNPT.TabiaPackedPhysicalColumnCheck19
+import WernerNPT.TabiaPackedPhysicalColumnCheck20
+import WernerNPT.TabiaPackedPhysicalColumnCheck21
+import WernerNPT.TabiaPackedPhysicalColumnCheck22
+import WernerNPT.TabiaPackedPhysicalColumnCheck23
+import WernerNPT.TabiaPackedPhysicalColumnCheck24
+import WernerNPT.TabiaPackedPhysicalColumnCheck25
+import WernerNPT.TabiaPackedPhysicalColumnCheck26
+import WernerNPT.TabiaPackedPhysicalColumnCheck27
+import WernerNPT.TabiaPackedPhysicalColumnCheck28
+import WernerNPT.TabiaPackedPhysicalColumnCheck29
+import WernerNPT.TabiaPackedPhysicalColumnCheck30
+import WernerNPT.TabiaPackedPhysicalColumnCheck31
+import WernerNPT.TabiaPackedPhysicalColumnCheck32
+import WernerNPT.TabiaPackedPhysicalColumnCheck33
+import WernerNPT.TabiaPackedPhysicalColumnCheck34
+import WernerNPT.TabiaPackedPhysicalColumnCheck35
+import WernerNPT.TabiaPackedPhysicalColumnCheck36
+import WernerNPT.TabiaPackedPhysicalColumnCheck37
+import WernerNPT.TabiaPackedPhysicalColumnCheck38
+import WernerNPT.TabiaPackedPhysicalColumnCheck39
+import WernerNPT.TabiaPackedPhysicalColumnCheck40
+import WernerNPT.TabiaPackedPhysicalColumnCheck41
+import WernerNPT.TabiaPackedPhysicalColumnCheck42
+import WernerNPT.TabiaPackedPhysicalColumnCheck43
+import WernerNPT.TabiaPackedPhysicalColumnCheck44
+import WernerNPT.TabiaPackedPhysicalColumnCheck45
+import WernerNPT.TabiaPackedPhysicalColumnCheck46
+import WernerNPT.TabiaPackedPhysicalColumnCheck47
+import WernerNPT.TabiaPackedPhysicalColumnCheck48
+import WernerNPT.TabiaPackedPhysicalColumnCheck49
+import WernerNPT.TabiaPackedPhysicalColumnCheck50
+import WernerNPT.TabiaPackedPhysicalColumnCheck51
+import WernerNPT.TabiaPackedPhysicalColumnCheck52
+import WernerNPT.TabiaPackedPhysicalColumnCheck53
+import WernerNPT.TabiaPackedPhysicalColumnCheck54
+import WernerNPT.TabiaPackedPhysicalColumnCheck55
+import WernerNPT.TabiaPackedPhysicalColumnCheck56
+import WernerNPT.TabiaPackedPhysicalColumnCheck57
+import WernerNPT.TabiaPackedPhysicalColumnCheck58
+import WernerNPT.TabiaPackedPhysicalColumnCheck59
+import WernerNPT.TabiaPackedPhysicalColumnCheck60
+import WernerNPT.TabiaPackedPhysicalColumnCheck61
+import WernerNPT.TabiaPackedPhysicalColumnCheck62
+import WernerNPT.TabiaPackedPhysicalColumnCheck63
+import WernerNPT.TabiaPackedPhysicalColumnCheck64
+import WernerNPT.TabiaPackedPhysicalColumnCheck65
+import WernerNPT.TabiaPackedPhysicalColumnCheck66
+import WernerNPT.TabiaPackedPhysicalColumnCheck67
+import WernerNPT.TabiaPackedPhysicalColumnCheck68
+import WernerNPT.TabiaPackedPhysicalColumnCheck69
+import WernerNPT.TabiaPackedPhysicalColumnCheck70
+import WernerNPT.TabiaPackedPhysicalColumnCheck71
+import WernerNPT.TabiaPackedPhysicalColumnCheck72
+import WernerNPT.TabiaPackedPhysicalColumnCheck73
+import WernerNPT.TabiaPackedPhysicalColumnCheck74
+import WernerNPT.TabiaPackedPhysicalColumnCheck75
+import WernerNPT.TabiaPackedPhysicalColumnCheck76
+import WernerNPT.TabiaPackedPhysicalColumnCheck77
+import WernerNPT.TabiaPackedPhysicalColumnCheck78
+import WernerNPT.TabiaPackedPhysicalColumnCheck79
+import WernerNPT.TabiaPackedPhysicalColumnCheck80
+import WernerNPT.TabiaPackedPhysicalColumnCheck81
+import WernerNPT.TabiaPackedPhysicalColumnCheck82
+import WernerNPT.TabiaPackedPhysicalColumnCheck83
+import WernerNPT.TabiaPackedPhysicalColumnCheck84
+import WernerNPT.TabiaPackedPhysicalColumnCheck85
+import WernerNPT.TabiaPackedPhysicalColumnCheck86
+import WernerNPT.TabiaPackedPhysicalColumnCheck87
+import WernerNPT.TabiaPackedPhysicalColumnCheck88
+import WernerNPT.TabiaPackedPhysicalColumnCheck89
+import Mathlib.Tactic.FinCases
+
+namespace WernerNPT.Tabia
+
+set_option maxRecDepth 18000 in
+set_option maxHeartbeats 1600000 in
+private theorem complete_physical_batches (b : Fin 90) :
+    tabiaPackedPhysicalColumnBatchCheck b = true := by
+  fin_cases b
+  · exact tabia_packed_physical_column_check_batch_0
+  · exact tabia_packed_physical_column_check_batch_1
+  · exact tabia_packed_physical_column_check_batch_2
+  · exact tabia_packed_physical_column_check_batch_3
+  · exact tabia_packed_physical_column_check_batch_4
+  · exact tabia_packed_physical_column_check_batch_5
+  · exact tabia_packed_physical_column_check_batch_6
+  · exact tabia_packed_physical_column_check_batch_7
+  · exact tabia_packed_physical_column_check_batch_8
+  · exact tabia_packed_physical_column_check_batch_9
+  · exact tabia_packed_physical_column_check_batch_10
+  · exact tabia_packed_physical_column_check_batch_11
+  · exact tabia_packed_physical_column_check_batch_12
+  · exact tabia_packed_physical_column_check_batch_13
+  · exact tabia_packed_physical_column_check_batch_14
+  · exact tabia_packed_physical_column_check_batch_15
+  · exact tabia_packed_physical_column_check_batch_16
+  · exact tabia_packed_physical_column_check_batch_17
+  · exact tabia_packed_physical_column_check_batch_18
+  · exact tabia_packed_physical_column_check_batch_19
+  · exact tabia_packed_physical_column_check_batch_20
+  · exact tabia_packed_physical_column_check_batch_21
+  · exact tabia_packed_physical_column_check_batch_22
+  · exact tabia_packed_physical_column_check_batch_23
+  · exact tabia_packed_physical_column_check_batch_24
+  · exact tabia_packed_physical_column_check_batch_25
+  · exact tabia_packed_physical_column_check_batch_26
+  · exact tabia_packed_physical_column_check_batch_27
+  · exact tabia_packed_physical_column_check_batch_28
+  · exact tabia_packed_physical_column_check_batch_29
+  · exact tabia_packed_physical_column_check_batch_30
+  · exact tabia_packed_physical_column_check_batch_31
+  · exact tabia_packed_physical_column_check_batch_32
+  · exact tabia_packed_physical_column_check_batch_33
+  · exact tabia_packed_physical_column_check_batch_34
+  · exact tabia_packed_physical_column_check_batch_35
+  · exact tabia_packed_physical_column_check_batch_36
+  · exact tabia_packed_physical_column_check_batch_37
+  · exact tabia_packed_physical_column_check_batch_38
+  · exact tabia_packed_physical_column_check_batch_39
+  · exact tabia_packed_physical_column_check_batch_40
+  · exact tabia_packed_physical_column_check_batch_41
+  · exact tabia_packed_physical_column_check_batch_42
+  · exact tabia_packed_physical_column_check_batch_43
+  · exact tabia_packed_physical_column_check_batch_44
+  · exact tabia_packed_physical_column_check_batch_45
+  · exact tabia_packed_physical_column_check_batch_46
+  · exact tabia_packed_physical_column_check_batch_47
+  · exact tabia_packed_physical_column_check_batch_48
+  · exact tabia_packed_physical_column_check_batch_49
+  · exact tabia_packed_physical_column_check_batch_50
+  · exact tabia_packed_physical_column_check_batch_51
+  · exact tabia_packed_physical_column_check_batch_52
+  · exact tabia_packed_physical_column_check_batch_53
+  · exact tabia_packed_physical_column_check_batch_54
+  · exact tabia_packed_physical_column_check_batch_55
+  · exact tabia_packed_physical_column_check_batch_56
+  · exact tabia_packed_physical_column_check_batch_57
+  · exact tabia_packed_physical_column_check_batch_58
+  · exact tabia_packed_physical_column_check_batch_59
+  · exact tabia_packed_physical_column_check_batch_60
+  · exact tabia_packed_physical_column_check_batch_61
+  · exact tabia_packed_physical_column_check_batch_62
+  · exact tabia_packed_physical_column_check_batch_63
+  · exact tabia_packed_physical_column_check_batch_64
+  · exact tabia_packed_physical_column_check_batch_65
+  · exact tabia_packed_physical_column_check_batch_66
+  · exact tabia_packed_physical_column_check_batch_67
+  · exact tabia_packed_physical_column_check_batch_68
+  · exact tabia_packed_physical_column_check_batch_69
+  · exact tabia_packed_physical_column_check_batch_70
+  · exact tabia_packed_physical_column_check_batch_71
+  · exact tabia_packed_physical_column_check_batch_72
+  · exact tabia_packed_physical_column_check_batch_73
+  · exact tabia_packed_physical_column_check_batch_74
+  · exact tabia_packed_physical_column_check_batch_75
+  · exact tabia_packed_physical_column_check_batch_76
+  · exact tabia_packed_physical_column_check_batch_77
+  · exact tabia_packed_physical_column_check_batch_78
+  · exact tabia_packed_physical_column_check_batch_79
+  · exact tabia_packed_physical_column_check_batch_80
+  · exact tabia_packed_physical_column_check_batch_81
+  · exact tabia_packed_physical_column_check_batch_82
+  · exact tabia_packed_physical_column_check_batch_83
+  · exact tabia_packed_physical_column_check_batch_84
+  · exact tabia_packed_physical_column_check_batch_85
+  · exact tabia_packed_physical_column_check_batch_86
+  · exact tabia_packed_physical_column_check_batch_87
+  · exact tabia_packed_physical_column_check_batch_88
+  · exact tabia_packed_physical_column_check_batch_89
+
+theorem tabia_verified_packed_replay_column (test : Fin 3) (i : Fin 1432) :
+    tabiaCheckRoundedPhysicalColumn test (tabiaReplayRoundedTables test) i = true :=
+  tabia_physical_column_checks_of_batches tabiaReplayRoundedTables
+    (fun b => tabia_packed_physical_column_batch_eq b ▸
+      complete_physical_batches b) test i
+
+theorem tabia_verified_packed_shared_replay_columns (k : Fin 716) :
+    tabiaCheckSharedPhysicalColumns tabiaReplayRoundedTables k = true := by
+  have check (test : Fin 3) (g : Bool) :
+      tabiaCheckSharedPhysicalColumn test (tabiaReplayRoundedTables test) g k
+        (tabiaPreparePhysicalBalancedColumn k) = true := by
+    rw [tabia_check_shared_physical_column_eq]
+    exact tabia_verified_packed_replay_column test (tabiaBalancedFlatIndex (g,k))
+  unfold tabiaCheckSharedPhysicalColumns
+  apply List.all_eq_true.mpr
+  intro test _
+  simp only [check,Bool.and_self]
+
+end WernerNPT.Tabia

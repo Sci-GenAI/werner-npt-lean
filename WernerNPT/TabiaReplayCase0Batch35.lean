@@ -1,0 +1,18 @@
+import WernerNPT.TabiaReplayCase0Matrices
+import WernerNPT.TabiaBalancedMiddleData0Batch35
+
+namespace WernerNPT.Tabia
+
+@[noinline] private def middleRows : Array (Array ℤ) :=
+  tabiaDecodeIntegerRows 1432 32 tabiaReplayMiddleRows0Batch35
+
+def tabiaReplayCase0Middle35 := tabiaMatrixOfIntegerRows 32 1432 middleRows
+
+set_option maxRecDepth 13000 in
+set_option maxHeartbeats 1000000 in
+theorem tabia_replay_case_0_batch_35 :
+    tabiaCongruenceRowsCheck tabiaReplayCase0Change tabiaReplayCase0Rounded
+      (tabiaBalancedBatchRow 35) tabiaReplayCase0Middle35 = true := by
+  native_decide
+
+end WernerNPT.Tabia
