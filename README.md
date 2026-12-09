@@ -2,6 +2,8 @@
 
 This repository contains Lean 4 code proving that one fixed qutrit Werner state is strictly NPT and undistillable from every finite number of copies.
 
+**Paper** [All-Copy Undistillability of an NPT Two-Qutrit Werner State (PDF)](paper/werner-npt.pdf)
+
 ## What the code proves
 
 Can an entangled state have a negative partial transpose and still remain undistillable at every finite copy count? The main theorem verifies this combination for a concrete Werner state on two qutrits. It proves a negative eigenvalue of the one-copy partial transpose and a nonnegative expectation on every Schmidt-rank-at-most-two vector across the full Alice–Bob cut, for every finite copy count. By the rank-two distillability criterion, the state is NPT bound entangled.
